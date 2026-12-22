@@ -1,0 +1,4 @@
+FROM rabbitmq:4-alpine
+EXPOSE 5672
+ENV RABBITMQ_DEFAULT_USER=roboshop \
+    RABBITMQ_DEFAULT_PASS=roboshop123
